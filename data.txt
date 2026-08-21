@@ -1,0 +1,9 @@
+Python is a high-level, interpreted, general-purpose programming language known for its simple and easy-to-understand syntax.
+Python is widely used for web development, data analysis, artificial intelligence, machine learning, automation, and software development.
+Python uses simple English-like commands, which makes it easy for beginners to learn and write programs.
+Python is dynamically typed, meaning you do not need to declare the data type of a variable explicitly.
+Python supports different programming concepts such as procedural, object-oriented, and functional programming.
+Python provides a large collection of built-in libraries and external packages that make development faster and easier.
+Python is platform-independent, so programs can run on Windows, Linux, and macOS with little or no modification.
+Python is open-source and has a large worldwide community of developers.
+Python is commonly used in modern technologies such as AI, Generative AI, Data Science, Machine Learning, and Automation.
